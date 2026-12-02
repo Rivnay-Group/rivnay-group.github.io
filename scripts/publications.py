@@ -23,7 +23,8 @@ Filter rules (spec: docs/superpowers/specs/2026-09-06-rivnay-lab-site-design.md,
   5. dedupe by normalised title (lowercase, alphanumerics only), keeping the copy
      with a journal source, then one with a DOI, then the fullest biblio, then
      the earliest publication date
-  6. append publications_manual.json "add" entries, replacing any with the same DOI
+  6. append publications_manual.json "add" entries, replacing any with the same DOI;
+     an add's optional "date" (YYYY-MM-DD) places it within its year, else it sorts last
   7. pre_northwestern = year < 2017, or the manual entry says so
   8. sort by year desc, then publication_date desc (created_date where OpenAlex
      pads a year-only date to Jan 1)
@@ -208,7 +209,7 @@ def build(works, manual):
         if e["doi"]:  # the hand-made copy wins over an OpenAlex copy with the same DOI
             entries = [x for x in entries if x["doi"] != e["doi"]]
         e["pre_northwestern"] = bool(e["pre_northwestern"]) or (e["year"] or 0) < 2017
-        e["_date"] = ""
+        e["_date"] = e.pop("date", None) or ""
         entries.append(e)
 
     entries.sort(key=lambda e: ((e["year"] or 0), e["_date"]), reverse=True)
@@ -337,6 +338,8 @@ def _selfcheck():
     assert to_entry({"open_access": {"oa_url": "http://hdl.handle.net/1"}})["oa"] == "https://hdl.handle.net/1"
     assert to_entry({"open_access": {"oa_url": "javascript:alert(1)"}})["oa"] is None
     assert to_entry({"publication_date": "2026-01-01", "created_date": "2026-09-16T00:00:00"})["_date"] == "2026-09-16"
+    got, _, _ = build([], {"add": [{"year": 2026, "doi": "10.1/a"}, {"year": 2026, "doi": "10.1/b", "date": "2026-12-02"}]})
+    assert [e["doi"] for e in got] == ["10.1/b", "10.1/a"] and "date" not in got[0]
 
 
 if __name__ == "__main__":

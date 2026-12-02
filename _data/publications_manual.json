@@ -94,6 +94,48 @@
    "oa": null,
    "openalex": "W4386256662",
    "pre_northwestern": false
+  },
+  {
+   "year": 2025,
+   "authors": "J. Pons i Tarrés, D. Zhu, C. Musumeci, Y. Kim, D. Meli, H. Yu, M. Jha, B. D. Paulsen, R. Wu, J. Kimpel, Z. Laswick, S. H. K. Paleti, Y. Zhang, S. Barlow, S. R. Marder, J. Nelson, J. Rivnay, C. Müller",
+   "title": "Anomalous Stiffening of a Conjugated Polymer During Electrochemical Oxidation",
+   "journal": "Advanced Functional Materials",
+   "volume": "36",
+   "issue": "19",
+   "pages": "e19980",
+   "doi": "10.1002/adfm.202519980",
+   "oa": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/adfm.202519980",
+   "openalex": "W4415299624",
+   "pre_northwestern": false,
+   "date": "2025-10-17"
+  },
+  {
+   "year": 2026,
+   "authors": "X. Xie, Y. Zhao, R. Wu, W. Xu, M. J. Bennington, N. W. John, R. Daso, J. Liu, A. Surendran, G. R. Spena, B. Jiang, J. Hester, V. A. Webster-Wood, T. Cheng, J. Rivnay",
+   "title": "Biohybrid robots with embedded conductive fibers for actuation, sensing, and closed-loop control",
+   "journal": "Matter",
+   "volume": "10",
+   "issue": null,
+   "pages": "103127",
+   "doi": "10.1016/j.matt.2026.103127",
+   "oa": null,
+   "openalex": null,
+   "pre_northwestern": false,
+   "date": "2026-12-02"
+  },
+  {
+   "year": 2013,
+   "authors": "L. H. Jimison, J. Rivnay, R. M. Owens",
+   "title": "Conducting Polymers to Control and Monitor Cells",
+   "journal": "Organic Electronics",
+   "volume": null,
+   "issue": null,
+   "pages": "27-67",
+   "doi": "10.1002/9783527650965.ch02",
+   "oa": null,
+   "openalex": "W1588796922",
+   "pre_northwestern": true,
+   "date": "2013-08-23"
   }
  ],
  "oa_via_doi": [
