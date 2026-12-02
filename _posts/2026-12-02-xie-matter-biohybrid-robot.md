@@ -10,7 +10,7 @@ image_alt: "Schematic. A PEDOT fiber is added to a small dish. Top row: the fibe
 excerpt: "In Matter, Xinran Xie and colleagues use soft conductive fibers to drive and sense the lab-grown muscles of a small walking robot."
 link: https://doi.org/10.1016/j.matt.2026.103127
 ---
-Xinran Xie, who earned her PhD in the group in 2026 and is now a postdoctoral researcher at Stanford University, is first author of "Biohybrid robots with embedded conductive fibers for actuation, sensing, and closed-loop control," published in *Matter*.
+Xinran Xie is first author of "Biohybrid robots with embedded conductive fibers for actuation, sensing, and closed-loop control," published in *Matter*. The paper presents work from her PhD in the group, which she completed in 2026. Xinran is now a postdoctoral researcher at Stanford University.
 
 Like animals, some robots can move by contracting living muscles. When an animal takes a step, its nerves tell its muscles when to contract and carry feedback that helps fine-tune the movement. In this study, Xinran and colleagues used soft, electrically conductive fibers to mimic both jobs.
 
